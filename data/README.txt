@@ -1,0 +1,1 @@
+Les fichiers sources Excel et Power BI ne sont pas publiés dans ce dépôt pour éviter de diffuser des données de travail potentiellement confidentielles. Les projets sont décrits dans le portfolio. Ajouter des fichiers de démonstration anonymisés uniquement après vérification des autorisations.
